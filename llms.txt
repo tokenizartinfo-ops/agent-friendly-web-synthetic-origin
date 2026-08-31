@@ -1,0 +1,19 @@
+# Agent Friendly Web Synthetic Origin
+
+> Synthetic, non-production canary for a reversible Agent Friendly Web publication flow.
+
+## Purpose
+
+- Validate one-file Draft PR preparation without touching a customer or production origin.
+- Keep review, merge and deployment as separate human decisions.
+- Demonstrate that the publication boundary can remain explicit and auditable.
+
+## Canonical public project
+
+- Website: https://agentfriendlyweb.dev/
+- Repository: https://github.com/tokenizartinfo-ops/agent-friendly-web
+- Method: AF-0 to AF-5 is a proprietary readiness method, not an official certification.
+
+## Safety boundary
+
+This repository contains synthetic public data only. This canary grants no authority to merge, deploy, change DNS, access a CMS or handle credentials.
